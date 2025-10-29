@@ -1,6 +1,6 @@
 Welcome to the ANXGWAS2025 wiki!
 
-Here we provide code or links to software/code that was used in our Anxiety GWAS paper. This page was created by the main analysest who ran the analyes.
+Here we provide code or links to software/code that was used in our Anxiety GWAS paper. This page was created by the main analysts who ran the analyes.
 ## 1. Filtering and aligning of GWAS summary statistics	
 ### 1.1. Filtering & aligning of GWAS summary statistics
 A bash/awk script that iterates over each summary statistic file, and filters and aligns them: 
